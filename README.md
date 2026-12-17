@@ -8,6 +8,12 @@ Built for **Studio1 Buildathon — PS-06, Path 1**. The demo uses fictional, low
 
 The app currently runs locally at `http://localhost:8501/` while Streamlit is running. It has not been deployed to a public website.
 
+## Deploy a public demo
+
+In [Streamlit Community Cloud](https://share.streamlit.io/), create an app from `gitdib/Circuit-Arbeit`, branch `main`, with `app.py` as the main file. In **Advanced settings → Secrets**, enter your own key as a root-level TOML value: `GENIFFY_API_KEY = "your-key"`. Add `OPENAI_API_KEY = "your-key"` only if you want AI suggestions. Never put keys in GitHub or a submission form. Streamlit exposes root-level secrets as environment variables, which the app and SDK read.
+
+Community Cloud's local filesystem is temporary. The SQLite accounts, device list, and worksheet can disappear on reboot or redeploy, so this hosting option is suitable only for a short public demo, not durable records. The cloud app starts with a fresh database; local accounts and devices do not transfer. Use fictional low-voltage data and do not rely on the app for real repairs.
+
 ## Setup on Ubuntu
 
 Open a terminal in this folder. Each command below is a separate command. If the first command reports that `venv` is unavailable, install the matching Ubuntu `python3-venv` package using your normal system package manager first.
