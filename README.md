@@ -1,6 +1,12 @@
 # CircuitRecall
 
-An electronics student's diagnostic workspace for fictional low-voltage circuits. It preserves measurements and attempted fixes across sessions, so a returning user can review the history before deciding what to check next. Studio1 Buildathon PS-06, Path 1.
+CircuitRecall is a diagnostic notebook for electronics projects. It keeps each device's component readings, fault status, repair notes, and previous observations together, so a returning user can resume troubleshooting with the relevant history in view.
+
+Built for **Studio1 Buildathon — PS-06, Path 1**. The demo uses fictional, low-voltage circuit data.
+
+**Project repository:** https://github.com/gitdib/Circuit-Arbeit
+
+The app currently runs locally at `http://localhost:8501/` while Streamlit is running. It has not been deployed to a public website.
 
 ## Setup on Ubuntu
 
