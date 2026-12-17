@@ -6,7 +6,9 @@ Built for **Studio1 Buildathon — PS-06, Path 1**. The demo uses fictional, low
 
 **Project repository:** https://github.com/gitdib/Circuit-Arbeit
 
-The app currently runs locally at `http://localhost:8501/` while Streamlit is running. It has not been deployed to a public website.
+**Public demo:** https://circuitrecall-gitdib.streamlit.app/
+
+The app also runs locally at `http://localhost:8501/` while Streamlit is running.
 
 ## Deploy a public demo
 
